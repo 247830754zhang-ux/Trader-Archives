@@ -1,0 +1,466 @@
+{
+ "lead_all": {
+  "group": "lead_all",
+  "n": 132,
+  "wins": 85,
+  "losses": 47,
+  "win_rate": 0.6439393939393939,
+  "win_rate_ci95": [
+   0.5592421891175997,
+   0.7204953875893884
+  ],
+  "avg_win": 52712.00458628224,
+  "avg_loss": 45974.19654613234,
+  "payoff_ratio": 1.1465562978004176,
+  "profit_factor": 2.073559261979478,
+  "net_pnl": 2319733.15216577,
+  "expectancy_usdt": 17573.736001255835,
+  "median_pnl": 5977.7672730449995,
+  "top1_share_of_gross_profit": 0.21023877054201773,
+  "top3_share_of_gross_profit": 0.37392658915453025,
+  "net_pnl_ex_top3": 644347.4451578201,
+  "avg_move_pct": 1.5085585500016425,
+  "median_move_pct": 0.8488623736468748,
+  "move_win_avg_pct": 3.4554059451575294,
+  "move_loss_avg_pct": -2.2553464139664063,
+  "expectancy_ci95_boot": [
+   -490.2119689175004,
+   38950.758957617276
+  ],
+  "hold_median_h": 14.122222222222224,
+  "hold_median_win_h": 17.23361111111111,
+  "hold_median_loss_h": 11.419722222222223,
+  "long_share": 0.5454545454545454,
+  "notional_median": 899990.66,
+  "notional_median_win": 772977.66,
+  "notional_median_loss": 934119.11,
+  "mfe_mae": {
+   "n": 132,
+   "winners_median_capture": 0.5677503810828816,
+   "winners_median_mae_pct": -0.8409157018610003,
+   "losers_median_mae_pct": -2.525062948681045,
+   "losers_median_mfe_pct": 1.8066573596223767,
+   "losers_with_mfe_over_1pct": 30,
+   "losers_n": 47,
+   "loss_exit_vs_mae_median": 0.7185329817410359
+  },
+  "btc_aligned_share": 0.5984848484848485,
+  "btc_aligned_net": 3609654.23459545,
+  "btc_against_net": -1289921.08242968
+ },
+ "lead_screenshotted": {
+  "group": "lead_screenshotted",
+  "n": 12,
+  "wins": 9,
+  "losses": 3,
+  "win_rate": 0.75,
+  "win_rate_ci95": [
+   0.46768966087934005,
+   0.9110599603710386
+  ],
+  "avg_win": 190514.25267377667,
+  "avg_loss": 201360.75260842333,
+  "payoff_ratio": 0.9461339918820262,
+  "profit_factor": 2.8384019756460783,
+  "net_pnl": 1110546.01623872,
+  "expectancy_usdt": 92545.50135322667,
+  "median_pnl": 2535.22690922,
+  "top1_share_of_gross_profit": 0.5493780269436903,
+  "top3_share_of_gross_profit": 0.952483201431222,
+  "net_pnl_ex_top3": -522608.61150624,
+  "avg_move_pct": 3.18473099883304,
+  "median_move_pct": 0.6638924539056457,
+  "move_win_avg_pct": 5.2330227816037995,
+  "move_loss_avg_pct": -2.9601443494792394,
+  "expectancy_ci95_boot": [
+   -67679.42100745333,
+   292873.56201017165
+  ],
+  "hold_median_h": 8.545555555555556,
+  "hold_median_win_h": 5.579166666666667,
+  "hold_median_loss_h": 63.16416666666667,
+  "long_share": 0.6666666666666666,
+  "notional_median": 1195148.345,
+  "notional_median_win": 772977.66,
+  "notional_median_loss": 5031243.16,
+  "mfe_mae": {
+   "n": 12,
+   "winners_median_capture": 0.5533728657490231,
+   "winners_median_mae_pct": -0.4462887378364089,
+   "losers_median_mae_pct": -3.3598390710702697,
+   "losers_median_mfe_pct": 1.8066573596223767,
+   "losers_with_mfe_over_1pct": 3,
+   "losers_n": 3,
+   "loss_exit_vs_mae_median": 0.731218436423614
+  },
+  "btc_aligned_share": 0.9166666666666666,
+  "btc_aligned_net": 1412375.56714275,
+  "btc_against_net": -301829.55090403
+ },
+ "lead_not_screenshotted": {
+  "group": "lead_not_screenshotted",
+  "n": 120,
+  "wins": 76,
+  "losses": 44,
+  "win_rate": 0.6333333333333333,
+  "win_rate_ci95": [
+   0.5442225769899933,
+   0.7141720173950921
+  ],
+  "avg_win": 36393.31731276316,
+  "avg_loss": 35379.65863279432,
+  "payoff_ratio": 1.0286508892154558,
+  "profit_factor": 1.7767606268266964,
+  "net_pnl": 1209187.13592705,
+  "expectancy_usdt": 10076.55946605875,
+  "median_pnl": 6080.822914554999,
+  "top1_share_of_gross_profit": 0.09095360012024753,
+  "top3_share_of_gross_profit": 0.22839960014984614,
+  "net_pnl_ex_top3": 577458.4826275699,
+  "avg_move_pct": 1.3409413051185026,
+  "median_move_pct": 0.8744334015786781,
+  "move_win_avg_pct": 3.2502963101829603,
+  "move_loss_avg_pct": -2.205003704286918,
+  "expectancy_ci95_boot": [
+   -777.1594936734172,
+   20720.53316626575
+  ],
+  "hold_median_h": 15.00125,
+  "hold_median_win_h": 18.66388888888889,
+  "hold_median_loss_h": 10.062361111111112,
+  "long_share": 0.5333333333333333,
+  "notional_median": 893340.71,
+  "notional_median_win": 805257.8500000001,
+  "notional_median_loss": 899990.66,
+  "mfe_mae": {
+   "n": 120,
+   "winners_median_capture": 0.5682902882375966,
+   "winners_median_mae_pct": -0.9153551106352964,
+   "losers_median_mae_pct": -2.506056177646643,
+   "losers_median_mfe_pct": 1.609670962806553,
+   "losers_with_mfe_over_1pct": 27,
+   "losers_n": 44,
+   "loss_exit_vs_mae_median": 0.7024215495774506
+  },
+  "btc_aligned_share": 0.5666666666666667,
+  "btc_aligned_net": 2197278.6674527,
+  "btc_against_net": -988091.5315256501
+ },
+ "by_asset_class": [
+  {
+   "group": "BTC/ETH",
+   "n": 47,
+   "wins": 31,
+   "losses": 16,
+   "win_rate": 0.6595744680851063,
+   "win_rate_ci95": [
+    0.5167065950530297,
+    0.7783273928623781
+   ],
+   "avg_win": 67804.4648832629,
+   "avg_loss": 62705.707900309375,
+   "payoff_ratio": 1.0813124857957048,
+   "profit_factor": 2.0950429412291784,
+   "net_pnl": 1098647.0849762,
+   "expectancy_usdt": 23375.46989311064,
+   "median_pnl": 9597.64267838,
+   "top1_share_of_gross_profit": 0.44814781110935625,
+   "top3_share_of_gross_profit": 0.6199763074642657,
+   "net_pnl_ex_top3": -204504.92982919002,
+   "avg_move_pct": 0.7386792361068558,
+   "median_move_pct": 0.6569700576083526,
+   "move_win_avg_pct": 1.8392616153162518,
+   "move_loss_avg_pct": -1.6092298395398557,
+   "expectancy_ci95_boot": [
+    -13810.763242602765,
+    73611.43508962978
+   ],
+   "hold_median_h": 13.04,
+   "hold_median_win_h": 15.448333333333334,
+   "hold_median_loss_h": 10.516111111111112,
+   "long_share": 0.44680851063829785,
+   "notional_median": 1808295.75,
+   "notional_median_win": 1631186.68,
+   "notional_median_loss": 2068141.755,
+   "mfe_mae": {
+    "n": 47,
+    "winners_median_capture": 0.5677503810828816,
+    "winners_median_mae_pct": -0.5113649441747192,
+    "losers_median_mae_pct": -2.1024786014642305,
+    "losers_median_mfe_pct": 0.4225987415945265,
+    "losers_with_mfe_over_1pct": 5,
+    "losers_n": 16,
+    "loss_exit_vs_mae_median": 0.9066369047075202
+   },
+   "btc_aligned_share": 0.6808510638297872,
+   "btc_aligned_net": 2058740.08102138,
+   "btc_against_net": -960092.99604518
+  },
+  {
+   "group": "山寨/Meme",
+   "n": 28,
+   "wins": 15,
+   "losses": 13,
+   "win_rate": 0.5357142857142857,
+   "win_rate_ci95": [
+    0.3581239514210167,
+    0.7046869626034041
+   ],
+   "avg_win": 40797.82743967,
+   "avg_loss": 26239.238144374616,
+   "payoff_ratio": 1.5548403964776154,
+   "profit_factor": 1.7940466113203257,
+   "net_pnl": 270857.31571818,
+   "expectancy_usdt": 9673.475561363572,
+   "median_pnl": 2466.47514042,
+   "top1_share_of_gross_profit": 0.31643879083060045,
+   "top3_share_of_gross_profit": 0.5633832943651125,
+   "net_pnl_ex_top3": -73914.90067033004,
+   "avg_move_pct": 2.5804651021125906,
+   "median_move_pct": 0.8009739895687651,
+   "move_win_avg_pct": 5.856276413306765,
+   "move_loss_avg_pct": -1.787283312812975,
+   "expectancy_ci95_boot": [
+    -14599.593315851429,
+    32339.147300156787
+   ],
+   "hold_median_h": 22.188055555555557,
+   "hold_median_win_h": 23.739444444444445,
+   "hold_median_loss_h": 15.801944444444445,
+   "long_share": 0.7142857142857143,
+   "notional_median": 435080.815,
+   "notional_median_win": 399919.1,
+   "notional_median_loss": 552798.41,
+   "mfe_mae": {
+    "n": 28,
+    "winners_median_capture": 0.4809164018418838,
+    "winners_median_mae_pct": -2.4306671802724944,
+    "losers_median_mae_pct": -3.224519430981432,
+    "losers_median_mfe_pct": 3.9892726066538486,
+    "losers_with_mfe_over_1pct": 13,
+    "losers_n": 13,
+    "loss_exit_vs_mae_median": 0.3866169655073918
+   },
+   "btc_aligned_share": 0.5714285714285714,
+   "btc_aligned_net": 509420.25532872,
+   "btc_against_net": -238562.93961054
+  },
+  {
+   "group": "美股/传统资产",
+   "n": 57,
+   "wins": 39,
+   "losses": 18,
+   "win_rate": 0.6842105263157895,
+   "win_rate_ci95": [
+    0.5551998120281706,
+    0.7899587636831847
+   ],
+   "avg_win": 45297.80940661,
+   "avg_loss": 45354.76752146667,
+   "payoff_ratio": 0.9987441647709977,
+   "profit_factor": 2.1639456903371617,
+   "net_pnl": 950228.75147139,
+   "expectancy_usdt": 16670.67985037526,
+   "median_pnl": 4191.82467529,
+   "top1_share_of_gross_profit": 0.27274696610497684,
+   "top3_share_of_gross_profit": 0.4968181096978312,
+   "net_pnl_ex_top3": 72542.64180045004,
+   "avg_move_pct": 1.6168207305972286,
+   "median_move_pct": 0.9046878201873776,
+   "move_win_avg_pct": 3.7965005878378664,
+   "move_loss_avg_pct": -3.1058189600908195,
+   "expectancy_ci95_boot": [
+    -5842.529001085088,
+    43014.82411417017
+   ],
+   "hold_median_h": 9.7275,
+   "hold_median_win_h": 9.7275,
+   "hold_median_loss_h": 10.046388888888888,
+   "long_share": 0.543859649122807,
+   "notional_median": 628430.13,
+   "notional_median_win": 622926.47,
+   "notional_median_loss": 745535.225,
+   "mfe_mae": {
+    "n": 57,
+    "winners_median_capture": 0.5782134555006428,
+    "winners_median_mae_pct": -1.1590510753320737,
+    "losers_median_mae_pct": -2.8708790782738025,
+    "losers_median_mfe_pct": 1.2336482049599529,
+    "losers_with_mfe_over_1pct": 12,
+    "losers_n": 18,
+    "loss_exit_vs_mae_median": 0.7921603623976401
+   },
+   "btc_aligned_share": 0.543859649122807,
+   "btc_aligned_net": 1041493.89824535,
+   "btc_against_net": -91265.14677395999
+  }
+ ],
+ "by_side": [
+  {
+   "group": "long",
+   "n": 72,
+   "wins": 42,
+   "losses": 30,
+   "win_rate": 0.5833333333333334,
+   "win_rate_ci95": [
+    0.4680748922563983,
+    0.6901496177750356
+   ],
+   "avg_win": 48085.297343105,
+   "avg_loss": 36846.419307638,
+   "payoff_ratio": 1.3050195445487225,
+   "profit_factor": 1.8270273623682116,
+   "net_pnl": 914189.90918127,
+   "expectancy_usdt": 12697.082071962082,
+   "median_pnl": 2535.22690922,
+   "top1_share_of_gross_profit": 0.23858335381317833,
+   "top3_share_of_gross_profit": 0.43812310832974494,
+   "net_pnl_ex_top3": 29364.151830580086,
+   "avg_move_pct": 1.6572270342392832,
+   "median_move_pct": 0.5879104092829324,
+   "move_win_avg_pct": 4.219330159435359,
+   "move_loss_avg_pct": -2.1417534617411063,
+   "expectancy_ci95_boot": [
+    -7405.517277620833,
+    34766.30201645944
+   ],
+   "hold_median_h": 8.633194444444445,
+   "hold_median_win_h": 12.587916666666667,
+   "hold_median_loss_h": 5.970138888888889,
+   "long_share": 1.0,
+   "notional_median": 657342.2949999999,
+   "notional_median_win": 601643.475,
+   "notional_median_loss": 745535.225,
+   "mfe_mae": {
+    "n": 72,
+    "winners_median_capture": 0.5703084889421428,
+    "winners_median_mae_pct": -1.3763955353819801,
+    "losers_median_mae_pct": -2.4469513236618834,
+    "losers_median_mfe_pct": 1.9952604683650788,
+    "losers_with_mfe_over_1pct": 20,
+    "losers_n": 30,
+    "loss_exit_vs_mae_median": 0.7192961720304663
+   },
+   "btc_aligned_share": 0.5416666666666666,
+   "btc_aligned_net": 1297873.17010355,
+   "btc_against_net": -383683.26092228
+  },
+  {
+   "group": "short",
+   "n": 60,
+   "wins": 43,
+   "losses": 17,
+   "win_rate": 0.7166666666666667,
+   "win_rate_ci95": [
+    0.5923247495026482,
+    0.8149332139569141
+   ],
+   "avg_win": 57231.113986594886,
+   "avg_loss": 62082.038731710585,
+   "payoff_ratio": 0.9218626700376398,
+   "profit_factor": 2.331770283036383,
+   "net_pnl": 1405543.2429845,
+   "expectancy_usdt": 23425.720716408334,
+   "median_pnl": 8835.80453909,
+   "top1_share_of_gross_profit": 0.3827723964925051,
+   "top3_share_of_gross_profit": 0.5297424907590839,
+   "net_pnl_ex_top3": 101879.86948094005,
+   "avg_move_pct": 1.3301563689164735,
+   "median_move_pct": 0.913247779961962,
+   "move_win_avg_pct": 2.7088436448405595,
+   "move_loss_avg_pct": -2.461233639874763,
+   "expectancy_ci95_boot": [
+    -6910.620112355,
+    63253.0145470155
+   ],
+   "hold_median_h": 21.119166666666665,
+   "hold_median_win_h": 19.570833333333333,
+   "hold_median_loss_h": 23.61111111111111,
+   "long_share": 0.0,
+   "notional_median": 1225250.7850000001,
+   "notional_median_win": 1099291.15,
+   "notional_median_loss": 1256949.31,
+   "mfe_mae": {
+    "n": 60,
+    "winners_median_capture": 0.5677503810828816,
+    "winners_median_mae_pct": -0.5509420948032195,
+    "losers_median_mae_pct": -2.7280419643250564,
+    "losers_median_mfe_pct": 1.2125292224826723,
+    "losers_with_mfe_over_1pct": 10,
+    "losers_n": 17,
+    "loss_exit_vs_mae_median": 0.7185329817410359
+   },
+   "btc_aligned_share": 0.6666666666666666,
+   "btc_aligned_net": 2311781.0644919,
+   "btc_against_net": -906237.8215074
+  }
+ ],
+ "chaining": {
+  "n": 132,
+  "chained_within_5min": 21,
+  "reverse_same_symbol": 0,
+  "after_loss": 12,
+  "after_loss_net_pnl": 933481.9293722,
+  "after_loss_win_rate": 0.6666666666666666
+ },
+ "size_change_next_trade": {
+  "win": {
+   "n": 84,
+   "median_ratio": 1.02062348966998
+  },
+  "loss": {
+   "n": 47,
+   "median_ratio": 1.0849139847516938
+  }
+ },
+ "leverage_dist": {
+  "1": 3,
+  "2": 30,
+  "3": 19,
+  "4": 8,
+  "5": 32,
+  "6": 3,
+  "7": 1,
+  "10": 26,
+  "15": 4,
+  "20": 6
+ },
+ "daily_beta_cn_day": {
+  "days": 138,
+  "active_days": 73,
+  "active_day_win_rate": 0.6575342465753424,
+  "usd_per_1pct_btc": -4270.557373153204,
+  "intercept_usd_per_day": 16956.833956747123,
+  "r2": 0.006075929607372577,
+  "t_beta": -0.9117992211624073,
+  "vs_abs_btc_move": {
+   "usd_per_1pct": -5379.514266939009,
+   "r2": 0.0050741987598578175,
+   "t": -0.8328328458513599
+  },
+  "btc_window_return_pct": -5.619919259008599
+ },
+ "by_regime": {
+  "下降趋势": {
+   "n": 46,
+   "win_rate": 0.6086956521739131,
+   "net": 1034330.48324726,
+   "long": 23,
+   "short": 23
+  },
+  "震荡": {
+   "n": 62,
+   "win_rate": 0.6451612903225806,
+   "net": 476578.86830608,
+   "long": 37,
+   "short": 25
+  },
+  "上升趋势": {
+   "n": 24,
+   "win_rate": 0.7083333333333334,
+   "net": 808823.80061243,
+   "long": 12,
+   "short": 12
+  }
+ }
+}

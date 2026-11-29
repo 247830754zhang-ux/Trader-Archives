@@ -1,0 +1,39 @@
+{
+ "R1": {
+  "start_cn": "2026-04-18 12:09",
+  "end_cn": "2026-05-06 23:15",
+  "days": 18.5,
+  "start_equity": 10000.0,
+  "peak_equity": 450000.0,
+  "peak_cn": "2026-04-29",
+  "last_observed_equity": 70000.0,
+  "withdrawn_total": 178000.0,
+  "value_multiple_incl_withdrawals": 24.8,
+  "max_drawdown_observed_points": -0.8444444444444444,
+  "btc_return_same_window": 0.07582302541313202,
+  "btc_start": 75653.8,
+  "btc_end": 81390.1,
+  "n_points": 10,
+  "offline_claims": []
+ },
+ "R2": {
+  "start_cn": "2026-05-07 13:41",
+  "end_cn": "2026-06-02 22:01",
+  "days": 26.3,
+  "start_equity": 10000.0,
+  "peak_equity": 300000.0,
+  "peak_cn": "2026-05-21",
+  "last_observed_equity": 160000.0,
+  "withdrawn_total": 100000.0,
+  "value_multiple_incl_withdrawals": 26.0,
+  "max_drawdown_observed_points": -0.8066666666666666,
+  "btc_return_same_window": -0.16555582510310185,
+  "btc_start": 79969.4,
+  "btc_end": 66730.0,
+  "n_points": 15,
+  "offline_claims": [
+   "从五月第一个1wu挑战，到六月的这1wu一路到100wu（直播已停，无法核验）",
+   "1wu到1000wr了（单位wr含义不明，无法核验）"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "all": {
+  "n_calls": 381,
+  "hit_rate": 0.47506561679790027,
+  "base_rate_same_symbols": 0.5124908252705607,
+  "excess_hit_rate": -0.0374252084726604,
+  "mean_signed_24h_ret_pct": 0.3190288713910761,
+  "mean_unconditional_signed_ret_pct": 0.07655091333105313,
+  "distinct_days": 39,
+  "long_calls": 115,
+  "short_calls": 266
+ },
+ "btc_eth": {
+  "n_calls": 129,
+  "hit_rate": 0.5038759689922481,
+  "base_rate_same_symbols": 0.5287165431045905,
+  "excess_hit_rate": -0.024840574112342417,
+  "mean_signed_24h_ret_pct": -0.1511627906976744,
+  "mean_unconditional_signed_ret_pct": 0.189356423977874,
+  "distinct_days": 37,
+  "long_calls": 38,
+  "short_calls": 91
+ },
+ "others": {
+  "n_calls": 252,
+  "hit_rate": 0.4603174603174603,
+  "base_rate_same_symbols": 0.5041848030459978,
+  "excess_hit_rate": -0.043867342728537484,
+  "mean_signed_24h_ret_pct": 0.5597222222222222,
+  "mean_unconditional_signed_ret_pct": 0.018805235261847207,
+  "distinct_days": 37,
+  "long_calls": 77,
+  "short_calls": 175
+ },
+ "stance_counts_all_slices": {
+  "复盘拆解": 448,
+  "核心心法": 282,
+  "做多": 89,
+  "区间观望": 202,
+  "做空": 206,
+  "止盈平仓": 58,
+  "止损认错": 52
+ },
+ "btc_unconditional_24h": {
+  "n": 233,
+  "share_down": 0.5622317596566524,
+  "mean_pct": -0.39141630901287555
+ }
+}

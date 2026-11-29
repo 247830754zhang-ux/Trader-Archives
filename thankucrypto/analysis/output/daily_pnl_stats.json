@@ -1,0 +1,48 @@
+{
+ "2026-08_full_month": {
+  "days": 30,
+  "win_days": 18,
+  "loss_days": 12,
+  "day_win_rate": 0.6,
+  "avg_win_day": 204005.0,
+  "avg_loss_day": 72102.79333333333,
+  "payoff": 2.8293633376570986,
+  "net": 2806856.48,
+  "best_day": 571710.0,
+  "worst_day": -298970.0,
+  "top5_days_share_of_net": 0.8303488320856363,
+  "stdev_day": 204953.46257506503,
+  "beta_utc_day": {
+   "n": 30,
+   "usd_per_1pct_btc": 17673.636335463172,
+   "intercept_usd_per_day": 80657.11827077583,
+   "r2": 0.036830881359694034,
+   "t_beta": 1.034746096261552,
+   "vs_abs_btc_move": {
+    "usd_per_1pct_abs_move": 39341.89699464951,
+    "r2": 0.13148560373538642,
+    "t": 2.0588732321553596
+   },
+   "btc_month_return_pct": 21.905109086119456
+  },
+  "beta_cn_day": {
+   "n": 30,
+   "usd_per_1pct_btc": 36138.94473393111,
+   "intercept_usd_per_day": 65185.523366849025,
+   "r2": 0.1314556253128849,
+   "t_beta": 2.058602981550278,
+   "vs_abs_btc_move": {
+    "usd_per_1pct_abs_move": 35640.00705783968,
+    "r2": 0.0900380386603159,
+    "t": 1.6644870078102416
+   },
+   "btc_month_return_pct": 23.556049720379534
+  }
+ },
+ "all_calendars_pooled": {
+  "days": 67,
+  "win_days": 45,
+  "day_win_rate": 0.6716417910447762,
+  "note": "除2026-08外均为本人挑选的“好周”截图，存在明显选择偏差"
+ }
+}

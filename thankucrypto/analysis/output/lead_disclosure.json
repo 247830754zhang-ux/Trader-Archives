@@ -1,0 +1,92 @@
+{
+ "window_utc": [
+  "2026-07-09 14:31:17",
+  "2026-11-22 21:19:15"
+ ],
+ "n_lead_positions": 132,
+ "clock_check_err_sum_by_offset": {
+  "+7": 0.144,
+  "+8": 0.0261,
+  "+9": 0.2016
+ },
+ "clock_check_n": 20,
+ "screenshots_in_window": 25,
+ "match_counts": {
+  "same_position": 9,
+  "none": 13,
+  "mirror": 3
+ },
+ "mirror_size_ratio_median": 13.76,
+ "mirror_same_outcome_sign": 1.0,
+ "mirror_open_gap_s_median": 51,
+ "note": "screenshot_posted = 该笔带单仓位（或其主账户镜像单）被晒过截图",
+ "screenshot_post_rate": {
+  "win": 0.10588235294117647,
+  "loss": 0.06382978723404255,
+  "top20_abs_pnl": 0.25
+ },
+ "posted_pnl_share": {
+  "of_gross_profit": 0.38268507335763285,
+  "of_gross_loss": 0.27956582087052495
+ },
+ "x_mention_rate_48h": {
+  "win": 0.5647058823529412,
+  "loss": 0.46808510638297873
+ },
+ "x_mention_with_image_rate": {
+  "win": 0.27058823529411763,
+  "loss": 0.14893617021276595
+ },
+ "by_pnl_quintile": [
+  {
+   "quintile": 1,
+   "pnl_range": [
+    -301830,
+    -9765
+   ],
+   "n": 26,
+   "screenshot_rate": 0.07692307692307693,
+   "x_mention_rate": 0.5
+  },
+  {
+   "quintile": 2,
+   "pnl_range": [
+    -8703,
+    1118
+   ],
+   "n": 26,
+   "screenshot_rate": 0.038461538461538464,
+   "x_mention_rate": 0.5
+  },
+  {
+   "quintile": 3,
+   "pnl_range": [
+    1196,
+    9598
+   ],
+   "n": 26,
+   "screenshot_rate": 0.15384615384615385,
+   "x_mention_rate": 0.5
+  },
+  {
+   "quintile": 4,
+   "pnl_range": [
+    9934,
+    32948
+   ],
+   "n": 26,
+   "screenshot_rate": 0.038461538461538464,
+   "x_mention_rate": 0.5769230769230769
+  },
+  {
+   "quintile": 5,
+   "pnl_range": [
+    33671,
+    941979
+   ],
+   "n": 28,
+   "screenshot_rate": 0.14285714285714285,
+   "x_mention_rate": 0.5714285714285714
+  }
+ ]
+}

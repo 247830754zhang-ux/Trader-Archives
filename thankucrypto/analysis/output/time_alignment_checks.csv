@@ -1,0 +1,6 @@
+﻿source,field,assumed_tz,method,result,verdict
+"X 推文 主表 3,420",date,以推文 ID 为准,与推文 ID(snowflake) 解码的 UTC 时间比对,date 比 UTC 快 0h: 3420 条,主表 date=UTC；补遗 date=UTC+8（两表口径不同，统一改用 ID 时间）
+X 推文 补遗 62,date,以推文 ID 为准,与推文 ID(snowflake) 解码的 UTC 时间比对,date 比 UTC 快 8h: 62 条,主表 date=UTC；补遗 date=UTC+8（两表口径不同，统一改用 ID 时间）
+微博 (943),date,UTC+8,无 ID 可解码；按平台惯例,40 篇为近似日期（00:0x 占位时间）,分钟级可用于宏观对照，不可用于与成交逐分钟对齐
+"币安直播 (56 场 / 1,337 切片)",liveStartTime / utc_ms vs start_cn,UTC+8（_cn 字段）,毫秒时间戳与 _cn 字符串互验,最大偏差 58 秒,一致；K 线 candle_time_s 为 epoch 秒
+币安仓位截图 (57 笔有时间),开/平仓时间（手机本地时区）,逐图校准,±7/8/9 时区下均价是否落在 1 分钟 K 线内 + 截图时间必须早于推文,"UTC+8: 54 笔, UTC+9: 3 笔",2026-11-10 截图为 UTC+9（同一笔单在两张图中相差 1 小时）
